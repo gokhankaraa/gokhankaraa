@@ -4,7 +4,7 @@
 
 I'm a Software Engineering student at Çankaya University. I build scalable backend applications with Java and Spring Boot and am learning AI technologies.
 
-[Website](https://gokhankaradev.com/en) · [LinkedIn](https://www.linkedin.com/in/g%C3%B6khan-kara) · [Email](mailto:gokhankara.swe@gmail.com) · [CV (PDF)](https://gokhankaradev.com/cv.pdf)
+[Website](https://gokhankaradev.com) · [LinkedIn](https://www.linkedin.com/in/g%C3%B6khan-kara) · [Email](mailto:gokhankara.swe@gmail.com) · [CV (PDF)](https://gokhankaradev.com/cv.pdf)
 
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
@@ -17,15 +17,16 @@ I'm a Software Engineering student at Çankaya University. I build scalable back
 
 ## Projects
 
-### [CTO Project Tracker](https://github.com/gokhankaraa/cto-project-tracker-backend)
-Backend where project managers submit weekly status reports and the CTO monitors all projects from a single dashboard. Built during my internship at Kolaysoft (June – July 2026).
+### [CTO Project Tracker](https://github.com/gokhankaraa/cto-project-tracker)
+Full-stack web app where project managers submit weekly status reports and the CTO follows every project, risk and decision from one dashboard. I built the backend during my internship at Kolaysoft (June – July 2026), then added the frontend and finished the app.
 
-- **17 REST endpoints** and **47 automated tests**
-- Validates business rules and returns a consistent error format across all endpoints
-- Aggregates project data for the CTO's portfolio dashboard
-- Swagger UI for trying the API in the browser; starts with a single command via a multi-stage Docker build
+- **31 REST endpoints** and **477 automated tests**
+- Login with JWT and role-based permissions
+- Risks, blockers, decisions and actions with owners and follow-up dates; a history of every change
+- Dashboard with a 12-week trend and an Excel export
+- The whole stack runs with Docker Compose, with CI on every push
 
-`Java 21` `Spring Boot` `Spring Data JPA` `Bean Validation` `JUnit` `Mockito` `MockMvc` `Docker`
+`Java 21` `Spring Boot` `Spring Security` `PostgreSQL` `Flyway` `React` `TypeScript` `Testcontainers` `Playwright` `Docker`
 
 ### [Content Scheduler](https://github.com/gokhankaraa/content-scheduler)
 Full-stack app that schedules video posts for YouTube, Instagram and TikTok.
@@ -35,14 +36,14 @@ Full-stack app that schedules video posts for YouTube, Instagram and TikTok.
 
 `Java 17` `Spring Boot` `Spring Security` `PostgreSQL` `Flyway` `React` `Vite` `Docker`
 
-### [gokhankaradev.com](https://gokhankaradev.com/en)
-My personal website, with an AI assistant that answers visitors' questions about my experience and projects.
+### [gokhankaradev.com](https://gokhankaradev.com)
+My personal website, showing my projects, skills and experience in one place.
 
-- The assistant answers only from the site's own content and says so when it doesn't know
-- Per-IP rate limiting, Turkish and English versions
+- English and Turkish versions, works on every screen size
+- Admin panel to edit the content; saving commits to GitHub and redeploys the site
 - Unit and end-to-end tests run in GitHub Actions on every push
 
-`TypeScript` `Next.js` `Tailwind CSS` `Vercel AI SDK` `Google Gemini` `Upstash Redis` `Vitest` `Playwright`
+`TypeScript` `Next.js` `Tailwind CSS` `Vitest` `Playwright`
 
 ## Experience
 
