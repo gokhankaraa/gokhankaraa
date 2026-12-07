@@ -1,4 +1,4 @@
-
+**Software Engineering Student · Junior Developer**
 
 [Website](https://gokhankaradev.com) · [LinkedIn](https://www.linkedin.com/in/g%C3%B6khan-kara) · [Email](mailto:gokhankara.swe@gmail.com) · [CV (PDF)](https://gokhankaradev.com/cv.pdf)
 
