@@ -1,8 +1,4 @@
-# Hi, I'm Gökhan Kara 👋
 
-**Software Engineering Student · Aspiring Developer**
-
-I'm a Software Engineering student at Çankaya University. I build scalable backend applications with Java and Spring Boot and am learning AI technologies.
 
 [Website](https://gokhankaradev.com) · [LinkedIn](https://www.linkedin.com/in/g%C3%B6khan-kara) · [Email](mailto:gokhankara.swe@gmail.com) · [CV (PDF)](https://gokhankaradev.com/cv.pdf)
 
